@@ -1,215 +1,2744 @@
-
 {
   "careers": [
     {
       "name": "Data Scientist",
       "category": "Data Science",
       "description": "Uses statistics, programming and machine learning to extract insights from data and solve business problems.",
-      "technical_skills": ["Python", "SQL", "Statistics", "Pandas", "NumPy", "Machine Learning", "Data Visualization", "Scikit-learn"],
-      "soft_skills": ["Analytical Thinking", "Problem Solving", "Communication", "Critical Thinking"],
-      "qualifications": ["B.Tech", "B.Sc", "M.Sc", "M.Tech", "MCA"],
-      "recommended_learning": ["Python Programming", "Statistics and Probability", "SQL", "Data Analysis", "Machine Learning", "Real-world Data Projects"]
+      "technical_skills": [
+        "Python",
+        "SQL",
+        "Statistics",
+        "Pandas",
+        "NumPy",
+        "Machine Learning",
+        "Data Visualization",
+        "Scikit-learn"
+      ],
+      "soft_skills": [
+        "Analytical Thinking",
+        "Problem Solving",
+        "Communication",
+        "Critical Thinking"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "B.Sc",
+        "M.Sc",
+        "M.Tech",
+        "MCA"
+      ],
+      "recommended_learning": [
+        "Python Programming",
+        "Statistics and Probability",
+        "SQL",
+        "Data Analysis",
+        "Machine Learning",
+        "Real-world Data Projects"
+      ],
+      "career_guidance": {
+        "roadmap": [
+          {
+            "level": "Beginner",
+            "duration": "1-2 months",
+            "topics": [
+              "Python",
+              "Statistics and probability",
+              "Linear algebra",
+              "SQL"
+            ]
+          },
+          {
+            "level": "Intermediate",
+            "duration": "2-3 months",
+            "topics": [
+              "Pandas and NumPy",
+              "Data visualization",
+              "Machine learning",
+              "Feature engineering"
+            ]
+          },
+          {
+            "level": "Advanced",
+            "duration": "2-3 months",
+            "topics": [
+              "Model evaluation",
+              "Deep learning basics",
+              "Experimentation",
+              "Model deployment"
+            ]
+          }
+        ],
+        "study_materials": [
+          {
+            "name": "Python",
+            "url": "https://docs.python.org/3/tutorial/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Kaggle Learn",
+            "url": "https://www.kaggle.com/learn",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Scikit-learn",
+            "url": "https://scikit-learn.org/stable/user_guide.html",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "StatQuest",
+            "url": "https://statquest.org/",
+            "type": "Official learning resource"
+          }
+        ],
+        "projects": [
+          {
+            "name": "Data Exploration",
+            "level": "Beginner",
+            "description": "Explore a real-world dataset and present insights."
+          },
+          {
+            "name": "Prediction Model",
+            "level": "Intermediate",
+            "description": "Train and evaluate a classification or regression model."
+          },
+          {
+            "name": "End-to-End ML Project",
+            "level": "Advanced",
+            "description": "Build, deploy and monitor a machine learning application."
+          }
+        ],
+        "interview_preparation": {
+          "topics": [
+            "Probability",
+            "Hypothesis testing",
+            "SQL",
+            "Feature engineering",
+            "Model evaluation",
+            "Overfitting"
+          ],
+          "questions": [
+            "Explain the core concepts and tools used in this career.",
+            "Describe a practical project you have completed.",
+            "How would you debug and solve a real-world problem?",
+            "How do you ensure quality, security and reliability?",
+            "Explain a technical challenge you faced and how you solved it."
+          ]
+        },
+        "certifications": [
+          "Google Advanced Data Analytics Certificate",
+          "Microsoft Fabric Analytics Engineer Associate",
+          "IBM Data Science Professional Certificate"
+        ],
+        "career_progression": [
+          "Junior Data Scientist",
+          "Data Scientist",
+          "Senior Data Scientist",
+          "Lead Data Scientist"
+        ]
+      }
     },
     {
       "name": "Data Analyst",
       "category": "Data Science",
       "description": "Analyzes datasets, creates reports and dashboards, and helps organizations make data-driven decisions.",
-      "technical_skills": ["Excel", "SQL", "Python", "Pandas", "Power BI", "Tableau", "Statistics", "Data Visualization"],
-      "soft_skills": ["Analytical Thinking", "Communication", "Attention to Detail", "Problem Solving"],
-      "qualifications": ["B.Tech", "B.Sc", "B.Com", "M.Sc", "MCA", "MBA"],
-      "recommended_learning": ["Advanced Excel", "SQL", "Statistics", "Python for Data Analysis", "Power BI", "Dashboard Projects"]
+      "technical_skills": [
+        "Excel",
+        "SQL",
+        "Python",
+        "Pandas",
+        "Power BI",
+        "Tableau",
+        "Statistics",
+        "Data Visualization"
+      ],
+      "soft_skills": [
+        "Analytical Thinking",
+        "Communication",
+        "Attention to Detail",
+        "Problem Solving"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "B.Sc",
+        "B.Com",
+        "M.Sc",
+        "MCA",
+        "MBA"
+      ],
+      "recommended_learning": [
+        "Advanced Excel",
+        "SQL",
+        "Statistics",
+        "Python for Data Analysis",
+        "Power BI",
+        "Dashboard Projects"
+      ],
+      "career_guidance": {
+        "roadmap": [
+          {
+            "level": "Beginner",
+            "duration": "1-2 months",
+            "topics": [
+              "Excel",
+              "Statistics",
+              "Data cleaning",
+              "Basic SQL"
+            ]
+          },
+          {
+            "level": "Intermediate",
+            "duration": "2-3 months",
+            "topics": [
+              "Python",
+              "Pandas",
+              "Data visualization",
+              "Power BI or Tableau"
+            ]
+          },
+          {
+            "level": "Advanced",
+            "duration": "2-3 months",
+            "topics": [
+              "Advanced SQL",
+              "Dashboard design",
+              "Business metrics",
+              "Analytical storytelling"
+            ]
+          }
+        ],
+        "study_materials": [
+          {
+            "name": "Kaggle Learn",
+            "url": "https://www.kaggle.com/learn",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Pandas Documentation",
+            "url": "https://pandas.pydata.org/docs/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "SQLBolt",
+            "url": "https://sqlbolt.com/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Microsoft Power BI Learning",
+            "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi/",
+            "type": "Official learning resource"
+          }
+        ],
+        "projects": [
+          {
+            "name": "Exploratory Data Analysis",
+            "level": "Beginner",
+            "description": "Clean and explore a public dataset."
+          },
+          {
+            "name": "Sales Dashboard",
+            "level": "Intermediate",
+            "description": "Create an interactive dashboard with business KPIs."
+          },
+          {
+            "name": "End-to-End Analytics",
+            "level": "Advanced",
+            "description": "Build a complete analysis with SQL, Python and visualizations."
+          }
+        ],
+        "interview_preparation": {
+          "topics": [
+            "SQL joins",
+            "Excel formulas",
+            "Pandas",
+            "Statistics",
+            "Data visualization",
+            "Business KPIs"
+          ],
+          "questions": [
+            "Explain the core concepts and tools used in this career.",
+            "Describe a practical project you have completed.",
+            "How would you debug and solve a real-world problem?",
+            "How do you ensure quality, security and reliability?",
+            "Explain a technical challenge you faced and how you solved it."
+          ]
+        },
+        "certifications": [
+          "Microsoft Power BI Data Analyst Associate",
+          "Tableau Certified Data Analyst",
+          "Google Data Analytics Certificate"
+        ],
+        "career_progression": [
+          "Junior Data Analyst",
+          "Data Analyst",
+          "Senior Data Analyst",
+          "Analytics Manager"
+        ]
+      }
     },
     {
       "name": "Machine Learning Engineer",
       "category": "AI/ML",
       "description": "Develops, trains and deploys machine learning models that solve practical problems.",
-      "technical_skills": ["Python", "Machine Learning", "Deep Learning", "NumPy", "Pandas", "Scikit-learn", "TensorFlow", "PyTorch", "SQL"],
-      "soft_skills": ["Problem Solving", "Analytical Thinking", "Critical Thinking", "Teamwork"],
-      "qualifications": ["B.Tech", "B.Sc", "M.Tech", "M.Sc", "MCA"],
-      "recommended_learning": ["Python", "Linear Algebra", "Statistics", "Machine Learning", "Deep Learning", "Model Deployment"]
+      "technical_skills": [
+        "Python",
+        "Machine Learning",
+        "Deep Learning",
+        "NumPy",
+        "Pandas",
+        "Scikit-learn",
+        "TensorFlow",
+        "PyTorch",
+        "SQL"
+      ],
+      "soft_skills": [
+        "Problem Solving",
+        "Analytical Thinking",
+        "Critical Thinking",
+        "Teamwork"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "B.Sc",
+        "M.Tech",
+        "M.Sc",
+        "MCA"
+      ],
+      "recommended_learning": [
+        "Python",
+        "Linear Algebra",
+        "Statistics",
+        "Machine Learning",
+        "Deep Learning",
+        "Model Deployment"
+      ],
+      "career_guidance": {
+        "roadmap": [
+          {
+            "level": "Beginner",
+            "duration": "1-2 months",
+            "topics": [
+              "Python",
+              "Linear algebra",
+              "Statistics",
+              "NumPy and Pandas"
+            ]
+          },
+          {
+            "level": "Intermediate",
+            "duration": "2-3 months",
+            "topics": [
+              "Scikit-learn",
+              "Supervised and unsupervised learning",
+              "Feature engineering",
+              "Model evaluation"
+            ]
+          },
+          {
+            "level": "Advanced",
+            "duration": "2-3 months",
+            "topics": [
+              "PyTorch or TensorFlow",
+              "MLOps",
+              "Model deployment",
+              "Monitoring and optimization"
+            ]
+          }
+        ],
+        "study_materials": [
+          {
+            "name": "Kaggle Learn",
+            "url": "https://www.kaggle.com/learn",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Scikit-learn",
+            "url": "https://scikit-learn.org/stable/user_guide.html",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "PyTorch Tutorials",
+            "url": "https://pytorch.org/tutorials/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Google Machine Learning Crash Course",
+            "url": "https://developers.google.com/machine-learning/crash-course",
+            "type": "Official learning resource"
+          }
+        ],
+        "projects": [
+          {
+            "name": "House Price Predictor",
+            "level": "Beginner",
+            "description": "Train a regression model on housing data."
+          },
+          {
+            "name": "Image Classifier",
+            "level": "Intermediate",
+            "description": "Build and evaluate a neural network."
+          },
+          {
+            "name": "Deployed ML API",
+            "level": "Advanced",
+            "description": "Serve a trained model through a Flask API."
+          }
+        ],
+        "interview_preparation": {
+          "topics": [
+            "Regression",
+            "Classification",
+            "Bias and variance",
+            "Cross-validation",
+            "Neural networks",
+            "MLOps"
+          ],
+          "questions": [
+            "Explain the core concepts and tools used in this career.",
+            "Describe a practical project you have completed.",
+            "How would you debug and solve a real-world problem?",
+            "How do you ensure quality, security and reliability?",
+            "Explain a technical challenge you faced and how you solved it."
+          ]
+        },
+        "certifications": [
+          "AWS Certified Machine Learning Engineer - Associate",
+          "Google Professional Machine Learning Engineer",
+          "Microsoft Azure AI Engineer Associate"
+        ],
+        "career_progression": [
+          "Junior ML Engineer",
+          "Machine Learning Engineer",
+          "Senior ML Engineer",
+          "ML Architect"
+        ]
+      }
     },
     {
       "name": "AI Researcher",
       "category": "AI/ML",
       "description": "Researches new artificial intelligence techniques, develops algorithms and experiments with advanced AI models.",
-      "technical_skills": ["Python", "Mathematics", "Linear Algebra", "Statistics", "Machine Learning", "Deep Learning", "PyTorch", "Research Methodology"],
-      "soft_skills": ["Critical Thinking", "Research Skills", "Problem Solving", "Communication"],
-      "qualifications": ["B.Tech", "M.Tech", "M.Sc", "PhD"],
-      "recommended_learning": ["Advanced Mathematics", "Python", "Machine Learning", "Deep Learning", "Reading Research Papers", "Research Projects"]
+      "technical_skills": [
+        "Python",
+        "Mathematics",
+        "Linear Algebra",
+        "Statistics",
+        "Machine Learning",
+        "Deep Learning",
+        "PyTorch",
+        "Research Methodology"
+      ],
+      "soft_skills": [
+        "Critical Thinking",
+        "Research Skills",
+        "Problem Solving",
+        "Communication"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "M.Tech",
+        "M.Sc",
+        "PhD"
+      ],
+      "recommended_learning": [
+        "Advanced Mathematics",
+        "Python",
+        "Machine Learning",
+        "Deep Learning",
+        "Reading Research Papers",
+        "Research Projects"
+      ]
     },
     {
       "name": "Deep Learning Engineer",
       "category": "AI/ML",
       "description": "Builds neural-network-based systems for applications such as computer vision, speech processing and natural language processing.",
-      "technical_skills": ["Python", "Deep Learning", "Neural Networks", "PyTorch", "TensorFlow", "Computer Vision", "NLP", "Mathematics"],
-      "soft_skills": ["Analytical Thinking", "Problem Solving", "Research Skills", "Teamwork"],
-      "qualifications": ["B.Tech", "M.Tech", "M.Sc", "MCA"],
-      "recommended_learning": ["Python", "Linear Algebra", "Neural Networks", "PyTorch", "Computer Vision", "Natural Language Processing"]
+      "technical_skills": [
+        "Python",
+        "Deep Learning",
+        "Neural Networks",
+        "PyTorch",
+        "TensorFlow",
+        "Computer Vision",
+        "NLP",
+        "Mathematics"
+      ],
+      "soft_skills": [
+        "Analytical Thinking",
+        "Problem Solving",
+        "Research Skills",
+        "Teamwork"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "M.Tech",
+        "M.Sc",
+        "MCA"
+      ],
+      "recommended_learning": [
+        "Python",
+        "Linear Algebra",
+        "Neural Networks",
+        "PyTorch",
+        "Computer Vision",
+        "Natural Language Processing"
+      ]
     },
-
     {
       "name": "Software Engineer",
       "category": "Software Development",
       "description": "Designs, develops, tests and maintains software applications and systems.",
-      "technical_skills": ["Java", "Python", "C++", "Data Structures", "Algorithms", "OOP", "SQL", "Git"],
-      "soft_skills": ["Problem Solving", "Teamwork", "Communication", "Critical Thinking"],
-      "qualifications": ["B.Tech", "B.Sc", "M.Tech", "MCA"],
-      "recommended_learning": ["Programming Fundamentals", "Data Structures and Algorithms", "Object-Oriented Programming", "Database Management", "Software Engineering", "Building Projects"]
+      "technical_skills": [
+        "Java",
+        "Python",
+        "C++",
+        "Data Structures",
+        "Algorithms",
+        "OOP",
+        "SQL",
+        "Git"
+      ],
+      "soft_skills": [
+        "Problem Solving",
+        "Teamwork",
+        "Communication",
+        "Critical Thinking"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "B.Sc",
+        "M.Tech",
+        "MCA"
+      ],
+      "recommended_learning": [
+        "Programming Fundamentals",
+        "Data Structures and Algorithms",
+        "Object-Oriented Programming",
+        "Database Management",
+        "Software Engineering",
+        "Building Projects"
+      ],
+      "career_guidance": {
+        "roadmap": [
+          {
+            "level": "Beginner",
+            "duration": "2 months",
+            "topics": [
+              "Java or Python",
+              "Programming fundamentals",
+              "OOP",
+              "Git",
+              "Basic SQL"
+            ]
+          },
+          {
+            "level": "Intermediate",
+            "duration": "2-3 months",
+            "topics": [
+              "Data Structures",
+              "Algorithms",
+              "DBMS",
+              "Operating Systems",
+              "Computer Networks",
+              "Software Testing"
+            ]
+          },
+          {
+            "level": "Advanced",
+            "duration": "3 months",
+            "topics": [
+              "System Design",
+              "Design Patterns",
+              "Clean Code",
+              "Distributed Systems",
+              "Cloud Fundamentals",
+              "Scalable Applications"
+            ]
+          }
+        ],
+        "study_materials": [
+          {
+            "name": "CS50 Introduction to Computer Science",
+            "url": "https://cs50.harvard.edu/x/",
+            "type": "Free university course"
+          },
+          {
+            "name": "Java Documentation",
+            "url": "https://dev.java/learn/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Python Tutorial",
+            "url": "https://docs.python.org/3/tutorial/",
+            "type": "Official documentation"
+          },
+          {
+            "name": "Git Documentation",
+            "url": "https://git-scm.com/doc",
+            "type": "Official documentation"
+          },
+          {
+            "name": "LeetCode Practice",
+            "url": "https://leetcode.com/problemset/",
+            "type": "Coding practice"
+          },
+          {
+            "name": "roadmap.sh",
+            "url": "https://roadmap.sh/software-design-architecture",
+            "type": "Learning roadmap"
+          }
+        ],
+        "projects": [
+          {
+            "name": "Student Management System",
+            "level": "Beginner",
+            "description": "Build a CRUD application using OOP and a database."
+          },
+          {
+            "name": "Expense Tracker",
+            "level": "Intermediate",
+            "description": "Build an application with authentication, reports and data visualization."
+          },
+          {
+            "name": "Real-time Collaboration Platform",
+            "level": "Advanced",
+            "description": "Build a multi-user application with APIs, database and real-time updates."
+          }
+        ],
+        "interview_preparation": {
+          "topics": [
+            "Arrays",
+            "Strings",
+            "Linked Lists",
+            "Stacks",
+            "Queues",
+            "Trees",
+            "Graphs",
+            "Dynamic Programming",
+            "OOP",
+            "DBMS",
+            "OS",
+            "Computer Networks",
+            "System Design"
+          ],
+          "questions": [
+            "Explain the four pillars of OOP.",
+            "What is the difference between an array and a linked list?",
+            "Explain stack and queue.",
+            "What is time complexity?",
+            "What is a process versus a thread?",
+            "Explain deadlock.",
+            "What is database normalization?",
+            "Explain the OSI model.",
+            "What is the difference between REST and GraphQL?",
+            "How would you design a URL-shortening system?"
+          ]
+        },
+        "certifications": [
+          {
+            "name": "HackerRank Problem Solving",
+            "url": "https://www.hackerrank.com/skills-verification"
+          },
+          {
+            "name": "Oracle Java Certification",
+            "url": "https://education.oracle.com/java"
+          }
+        ],
+        "career_progression": [
+          "Junior Software Engineer",
+          "Software Engineer",
+          "Senior Software Engineer",
+          "Staff Engineer",
+          "Principal Engineer"
+        ]
+      }
     },
     {
       "name": "Frontend Developer",
       "category": "Software Development",
       "description": "Builds the visual and interactive parts of websites and web applications.",
-      "technical_skills": ["HTML", "CSS", "JavaScript", "React", "Responsive Design", "Git", "UI Design"],
-      "soft_skills": ["Creativity", "Attention to Detail", "Problem Solving", "Communication"],
-      "qualifications": ["B.Tech", "B.Sc", "MCA", "M.Tech"],
-      "recommended_learning": ["HTML", "CSS", "JavaScript", "Responsive Web Design", "React", "Frontend Projects"]
+      "technical_skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Responsive Design",
+        "Git",
+        "UI Design"
+      ],
+      "soft_skills": [
+        "Creativity",
+        "Attention to Detail",
+        "Problem Solving",
+        "Communication"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "B.Sc",
+        "MCA",
+        "M.Tech"
+      ],
+      "recommended_learning": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Responsive Web Design",
+        "React",
+        "Frontend Projects"
+      ]
     },
     {
       "name": "Backend Developer",
       "category": "Software Development",
       "description": "Develops server-side application logic, APIs, databases and application infrastructure.",
-      "technical_skills": ["Python", "Java", "Django", "Flask", "SQL", "REST APIs", "Git", "Database Design"],
-      "soft_skills": ["Problem Solving", "Analytical Thinking", "Teamwork", "Communication"],
-      "qualifications": ["B.Tech", "B.Sc", "MCA", "M.Tech"],
-      "recommended_learning": ["Python or Java", "Backend Frameworks", "SQL", "REST API Development", "Authentication", "Backend Projects"]
+      "technical_skills": [
+        "Python",
+        "Java",
+        "Django",
+        "Flask",
+        "SQL",
+        "REST APIs",
+        "Git",
+        "Database Design"
+      ],
+      "soft_skills": [
+        "Problem Solving",
+        "Analytical Thinking",
+        "Teamwork",
+        "Communication"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "B.Sc",
+        "MCA",
+        "M.Tech"
+      ],
+      "recommended_learning": [
+        "Python or Java",
+        "Backend Frameworks",
+        "SQL",
+        "REST API Development",
+        "Authentication",
+        "Backend Projects"
+      ],
+      "career_guidance": {
+        "roadmap": [
+          {
+            "level": "Beginner",
+            "duration": "1-2 months",
+            "topics": [
+              "Python",
+              "Java or another backend language",
+              "OOP",
+              "Data Structures",
+              "Git",
+              "SQL fundamentals"
+            ]
+          },
+          {
+            "level": "Intermediate",
+            "duration": "2-3 months",
+            "topics": [
+              "Django or Flask",
+              "REST APIs",
+              "PostgreSQL",
+              "Authentication",
+              "ORM",
+              "API Testing"
+            ]
+          },
+          {
+            "level": "Advanced",
+            "duration": "2-3 months",
+            "topics": [
+              "Caching",
+              "Redis",
+              "Docker",
+              "Cloud Deployment",
+              "Security",
+              "Scalability",
+              "System Design"
+            ]
+          }
+        ],
+        "study_materials": [
+          {
+            "name": "Python Tutorial",
+            "url": "https://docs.python.org/3/tutorial/",
+            "type": "Official documentation"
+          },
+          {
+            "name": "Django Official Tutorial",
+            "url": "https://www.djangoproject.com/start/",
+            "type": "Official documentation"
+          },
+          {
+            "name": "Flask Tutorial",
+            "url": "https://flask.palletsprojects.com/en/stable/tutorial/",
+            "type": "Official documentation"
+          },
+          {
+            "name": "PostgreSQL Tutorial",
+            "url": "https://www.postgresql.org/docs/current/tutorial.html",
+            "type": "Official documentation"
+          },
+          {
+            "name": "REST API Concepts",
+            "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview",
+            "type": "Free learning guide"
+          },
+          {
+            "name": "OWASP Top 10",
+            "url": "https://owasp.org/www-project-top-ten/",
+            "type": "Security resource"
+          }
+        ],
+        "projects": [
+          {
+            "name": "Task Management API",
+            "level": "Beginner",
+            "description": "Create CRUD APIs with database storage."
+          },
+          {
+            "name": "Authentication System",
+            "level": "Intermediate",
+            "description": "Build registration, login, password reset and role-based access."
+          },
+          {
+            "name": "Scalable E-commerce Backend",
+            "level": "Advanced",
+            "description": "Build product, payment integration, order and inventory APIs."
+          }
+        ],
+        "interview_preparation": {
+          "topics": [
+            "OOP",
+            "Data Structures",
+            "SQL",
+            "Database Indexing",
+            "REST APIs",
+            "HTTP",
+            "Authentication",
+            "Caching",
+            "Concurrency",
+            "System Design"
+          ],
+          "questions": [
+            "What happens when an API request reaches a server?",
+            "What is the difference between SQL and NoSQL?",
+            "What is database indexing?",
+            "Explain database normalization.",
+            "What is middleware?",
+            "What is authentication versus authorization?",
+            "How would you design a URL-shortening service?",
+            "How do you improve API performance?"
+          ]
+        },
+        "certifications": [
+          {
+            "name": "HackerRank Python Skills",
+            "url": "https://www.hackerrank.com/skills-verification"
+          },
+          {
+            "name": "AWS Certified Developer",
+            "url": "https://aws.amazon.com/certification/certified-developer-associate/"
+          }
+        ],
+        "career_progression": [
+          "Junior Backend Developer",
+          "Backend Developer",
+          "Senior Backend Developer",
+          "Backend Architect",
+          "Engineering Lead"
+        ]
+      }
     },
     {
       "name": "Full Stack Developer",
       "category": "Software Development",
       "description": "Develops complete web applications by working on both frontend and backend technologies.",
-      "technical_skills": ["HTML", "CSS", "JavaScript", "Python", "Django", "Flask", "SQL", "REST APIs", "Git"],
-      "soft_skills": ["Problem Solving", "Creativity", "Teamwork", "Communication"],
-      "qualifications": ["B.Tech", "B.Sc", "MCA", "M.Tech"],
-      "recommended_learning": ["HTML and CSS", "JavaScript", "Frontend Development", "Python", "Django or Flask", "Database Management", "Full Stack Projects"]
+      "technical_skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Python",
+        "Django",
+        "Flask",
+        "SQL",
+        "REST APIs",
+        "Git"
+      ],
+      "soft_skills": [
+        "Problem Solving",
+        "Creativity",
+        "Teamwork",
+        "Communication"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "B.Sc",
+        "MCA",
+        "M.Tech"
+      ],
+      "recommended_learning": [
+        "HTML and CSS",
+        "JavaScript",
+        "Frontend Development",
+        "Python",
+        "Django or Flask",
+        "Database Management",
+        "Full Stack Projects"
+      ],
+      "career_guidance": {
+        "roadmap": [
+          {
+            "level": "Beginner",
+            "duration": "1-2 months",
+            "topics": [
+              "HTML",
+              "CSS",
+              "Responsive Design",
+              "JavaScript fundamentals",
+              "Git and GitHub"
+            ]
+          },
+          {
+            "level": "Intermediate",
+            "duration": "2-3 months",
+            "topics": [
+              "JavaScript DOM",
+              "Python",
+              "Django or Flask",
+              "SQL",
+              "REST APIs",
+              "Authentication"
+            ]
+          },
+          {
+            "level": "Advanced",
+            "duration": "2-3 months",
+            "topics": [
+              "PostgreSQL",
+              "Testing",
+              "Web Security",
+              "Deployment",
+              "Performance Optimization",
+              "System Design"
+            ]
+          }
+        ],
+        "study_materials": [
+          {
+            "name": "MDN Web Development",
+            "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+            "type": "Free course"
+          },
+          {
+            "name": "The Odin Project",
+            "url": "https://www.theodinproject.com/",
+            "type": "Free full-stack curriculum"
+          },
+          {
+            "name": "Django Official Tutorial",
+            "url": "https://www.djangoproject.com/start/",
+            "type": "Official documentation"
+          },
+          {
+            "name": "Flask Tutorial",
+            "url": "https://flask.palletsprojects.com/en/stable/tutorial/",
+            "type": "Official documentation"
+          },
+          {
+            "name": "PostgreSQL Tutorial",
+            "url": "https://www.postgresql.org/docs/current/tutorial.html",
+            "type": "Official documentation"
+          },
+          {
+            "name": "Git Documentation",
+            "url": "https://git-scm.com/doc",
+            "type": "Official documentation"
+          }
+        ],
+        "projects": [
+          {
+            "name": "Personal Portfolio",
+            "level": "Beginner",
+            "description": "Build a responsive portfolio with projects and contact information."
+          },
+          {
+            "name": "E-commerce Platform",
+            "level": "Intermediate",
+            "description": "Build product listings, cart, authentication and order management."
+          },
+          {
+            "name": "Learning Management System",
+            "level": "Advanced",
+            "description": "Build student accounts, courses, quizzes, progress tracking and admin dashboard."
+          }
+        ],
+        "interview_preparation": {
+          "topics": [
+            "HTML semantics",
+            "CSS Flexbox and Grid",
+            "JavaScript closures and promises",
+            "Python OOP",
+            "Django architecture",
+            "REST APIs",
+            "SQL joins",
+            "Authentication",
+            "HTTP methods",
+            "Deployment"
+          ],
+          "questions": [
+            "What happens when you enter a URL in a browser?",
+            "What is the difference between frontend and backend?",
+            "Explain the MVC and MVT architectures.",
+            "What is REST API?",
+            "What is the difference between GET and POST?",
+            "Explain SQL joins.",
+            "How does authentication work in a web application?",
+            "What is the difference between session and token authentication?"
+          ]
+        },
+        "certifications": [
+          {
+            "name": "freeCodeCamp Responsive Web Design",
+            "url": "https://www.freecodecamp.org/learn/"
+          },
+          {
+            "name": "Meta Front-End Developer Certificate",
+            "url": "https://www.coursera.org/professional-certificates/meta-front-end-developer"
+          }
+        ],
+        "career_progression": [
+          "Junior Web Developer",
+          "Full Stack Developer",
+          "Senior Full Stack Developer",
+          "Technical Lead",
+          "Software Architect"
+        ]
+      }
     },
     {
       "name": "Security Engineer",
       "category": "Cybersecurity",
       "description": "Designs and maintains systems that protect applications, networks and organizational data.",
-      "technical_skills": ["Networking", "Linux", "Python", "Cybersecurity", "Firewalls", "Encryption", "System Security"],
-      "soft_skills": ["Analytical Thinking", "Problem Solving", "Attention to Detail", "Communication"],
-      "qualifications": ["B.Tech", "B.Sc", "M.Tech", "MCA"],
-      "recommended_learning": ["Computer Networks", "Linux", "Security Fundamentals", "Cryptography", "Network Security", "Security Labs"]
+      "technical_skills": [
+        "Networking",
+        "Linux",
+        "Python",
+        "Cybersecurity",
+        "Firewalls",
+        "Encryption",
+        "System Security"
+      ],
+      "soft_skills": [
+        "Analytical Thinking",
+        "Problem Solving",
+        "Attention to Detail",
+        "Communication"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "B.Sc",
+        "M.Tech",
+        "MCA"
+      ],
+      "recommended_learning": [
+        "Computer Networks",
+        "Linux",
+        "Security Fundamentals",
+        "Cryptography",
+        "Network Security",
+        "Security Labs"
+      ]
     },
-
     {
       "name": "Cybersecurity Analyst",
       "category": "Cybersecurity",
       "description": "Monitors systems, investigates security incidents and identifies vulnerabilities to protect organizational information.",
-      "technical_skills": ["Networking", "Linux", "Python", "SIEM", "Threat Analysis", "Cybersecurity", "Incident Response"],
-      "soft_skills": ["Analytical Thinking", "Attention to Detail", "Problem Solving", "Communication"],
-      "qualifications": ["B.Tech", "B.Sc", "M.Tech", "MCA"],
-      "recommended_learning": ["Networking Fundamentals", "Linux", "Cybersecurity Fundamentals", "SIEM Tools", "Threat Detection", "Security Labs"]
+      "technical_skills": [
+        "Networking",
+        "Linux",
+        "Python",
+        "SIEM",
+        "Threat Analysis",
+        "Cybersecurity",
+        "Incident Response"
+      ],
+      "soft_skills": [
+        "Analytical Thinking",
+        "Attention to Detail",
+        "Problem Solving",
+        "Communication"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "B.Sc",
+        "M.Tech",
+        "MCA"
+      ],
+      "recommended_learning": [
+        "Networking Fundamentals",
+        "Linux",
+        "Cybersecurity Fundamentals",
+        "SIEM Tools",
+        "Threat Detection",
+        "Security Labs"
+      ],
+      "career_guidance": {
+        "roadmap": [
+          {
+            "level": "Beginner",
+            "duration": "1-2 months",
+            "topics": [
+              "Networking",
+              "Linux and Windows basics",
+              "Security fundamentals",
+              "Python basics"
+            ]
+          },
+          {
+            "level": "Intermediate",
+            "duration": "2-3 months",
+            "topics": [
+              "SIEM tools",
+              "Log analysis",
+              "Vulnerability management",
+              "Incident response"
+            ]
+          },
+          {
+            "level": "Advanced",
+            "duration": "2-3 months",
+            "topics": [
+              "Threat intelligence",
+              "Security monitoring",
+              "Digital forensics",
+              "Security architecture"
+            ]
+          }
+        ],
+        "study_materials": [
+          {
+            "name": "Cisco Skills for All",
+            "url": "https://skillsforall.com/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "TryHackMe",
+            "url": "https://tryhackme.com/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "OWASP",
+            "url": "https://owasp.org/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "MITRE ATT&CK",
+            "url": "https://attack.mitre.org/",
+            "type": "Official learning resource"
+          }
+        ],
+        "projects": [
+          {
+            "name": "Log Analyzer",
+            "level": "Beginner",
+            "description": "Analyze sample system logs for suspicious activity."
+          },
+          {
+            "name": "Vulnerability Assessment",
+            "level": "Intermediate",
+            "description": "Assess a deliberately vulnerable lab application."
+          },
+          {
+            "name": "Security Monitoring Lab",
+            "level": "Advanced",
+            "description": "Build a home lab to monitor and investigate security events."
+          }
+        ],
+        "interview_preparation": {
+          "topics": [
+            "TCP/IP",
+            "SIEM",
+            "Incident response",
+            "Threat intelligence",
+            "Vulnerability assessment",
+            "Access control"
+          ],
+          "questions": [
+            "Explain the core concepts and tools used in this career.",
+            "Describe a practical project you have completed.",
+            "How would you debug and solve a real-world problem?",
+            "How do you ensure quality, security and reliability?",
+            "Explain a technical challenge you faced and how you solved it."
+          ]
+        },
+        "certifications": [
+          "CompTIA Security+",
+          "ISC2 Certified in Cybersecurity",
+          "CompTIA CySA+"
+        ],
+        "career_progression": [
+          "Security Analyst",
+          "Cybersecurity Analyst",
+          "Senior Security Analyst",
+          "Security Consultant"
+        ]
+      }
     },
     {
       "name": "Ethical Hacker",
       "category": "Cybersecurity",
       "description": "Performs authorized security testing to discover vulnerabilities before malicious attackers exploit them.",
-      "technical_skills": ["Networking", "Linux", "Python", "Penetration Testing", "Kali Linux", "Web Security", "Cryptography"],
-      "soft_skills": ["Problem Solving", "Critical Thinking", "Research Skills", "Attention to Detail"],
-      "qualifications": ["B.Tech", "B.Sc", "M.Tech", "MCA"],
-      "recommended_learning": ["Networking", "Linux", "Python", "Web Application Security", "Penetration Testing", "Ethical Hacking Labs"]
+      "technical_skills": [
+        "Networking",
+        "Linux",
+        "Python",
+        "Penetration Testing",
+        "Kali Linux",
+        "Web Security",
+        "Cryptography"
+      ],
+      "soft_skills": [
+        "Problem Solving",
+        "Critical Thinking",
+        "Research Skills",
+        "Attention to Detail"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "B.Sc",
+        "M.Tech",
+        "MCA"
+      ],
+      "recommended_learning": [
+        "Networking",
+        "Linux",
+        "Python",
+        "Web Application Security",
+        "Penetration Testing",
+        "Ethical Hacking Labs"
+      ]
     },
     {
       "name": "Business Analyst",
       "category": "Data Science",
       "description": "Studies business processes and data to identify problems and recommend improvements.",
-      "technical_skills": ["Excel", "SQL", "Power BI", "Tableau", "Statistics", "Data Analysis", "Business Intelligence"],
-      "soft_skills": ["Communication", "Analytical Thinking", "Critical Thinking", "Problem Solving"],
-      "qualifications": ["B.Tech", "BBA", "B.Com", "MBA", "MCA"],
-      "recommended_learning": ["Excel", "SQL", "Business Analysis", "Statistics", "Power BI", "Business Case Studies"]
+      "technical_skills": [
+        "Excel",
+        "SQL",
+        "Power BI",
+        "Tableau",
+        "Statistics",
+        "Data Analysis",
+        "Business Intelligence"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Analytical Thinking",
+        "Critical Thinking",
+        "Problem Solving"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "BBA",
+        "B.Com",
+        "MBA",
+        "MCA"
+      ],
+      "recommended_learning": [
+        "Excel",
+        "SQL",
+        "Business Analysis",
+        "Statistics",
+        "Power BI",
+        "Business Case Studies"
+      ],
+      "career_guidance": {
+        "roadmap": [
+          {
+            "level": "Beginner",
+            "duration": "1-2 months",
+            "topics": [
+              "Business fundamentals",
+              "Excel",
+              "Basic statistics",
+              "Communication"
+            ]
+          },
+          {
+            "level": "Intermediate",
+            "duration": "2-3 months",
+            "topics": [
+              "SQL",
+              "Power BI",
+              "Requirement gathering",
+              "Process modelling"
+            ]
+          },
+          {
+            "level": "Advanced",
+            "duration": "2-3 months",
+            "topics": [
+              "Advanced analytics",
+              "Stakeholder management",
+              "Agile and Scrum",
+              "Business strategy"
+            ]
+          }
+        ],
+        "study_materials": [
+          {
+            "name": "Microsoft Excel Help",
+            "url": "https://support.microsoft.com/excel",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "SQLBolt",
+            "url": "https://sqlbolt.com/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Microsoft Power BI Learning",
+            "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Atlassian Agile",
+            "url": "https://www.atlassian.com/agile",
+            "type": "Official learning resource"
+          }
+        ],
+        "projects": [
+          {
+            "name": "Sales Analysis",
+            "level": "Beginner",
+            "description": "Analyze sales data and identify business trends."
+          },
+          {
+            "name": "Business Dashboard",
+            "level": "Intermediate",
+            "description": "Create a Power BI KPI dashboard."
+          },
+          {
+            "name": "Process Improvement Study",
+            "level": "Advanced",
+            "description": "Analyze a workflow and propose measurable improvements."
+          }
+        ],
+        "interview_preparation": {
+          "topics": [
+            "Requirement elicitation",
+            "SQL",
+            "Excel",
+            "Power BI",
+            "Use cases",
+            "Agile"
+          ],
+          "questions": [
+            "Explain the core concepts and tools used in this career.",
+            "Describe a practical project you have completed.",
+            "How would you debug and solve a real-world problem?",
+            "How do you ensure quality, security and reliability?",
+            "Explain a technical challenge you faced and how you solved it."
+          ]
+        },
+        "certifications": [
+          "ECBA",
+          "Microsoft Power BI Data Analyst Associate",
+          "PMI Professional in Business Analysis"
+        ],
+        "career_progression": [
+          "Junior Business Analyst",
+          "Business Analyst",
+          "Senior Business Analyst",
+          "Product or Strategy Manager"
+        ]
+      }
     },
-
     {
       "name": "Business Manager",
       "category": "Management",
       "description": "Plans business operations, manages teams and resources, and works toward organizational goals.",
-      "technical_skills": ["Excel", "Business Strategy", "Financial Analysis", "Project Management", "Data Analysis"],
-      "soft_skills": ["Leadership", "Communication", "Decision Making", "Teamwork"],
-      "qualifications": ["BBA", "MBA", "B.Com", "B.Tech"],
-      "recommended_learning": ["Business Fundamentals", "Financial Management", "Leadership", "Strategic Planning", "Project Management", "Business Case Studies"]
+      "technical_skills": [
+        "Excel",
+        "Business Strategy",
+        "Financial Analysis",
+        "Project Management",
+        "Data Analysis"
+      ],
+      "soft_skills": [
+        "Leadership",
+        "Communication",
+        "Decision Making",
+        "Teamwork"
+      ],
+      "qualifications": [
+        "BBA",
+        "MBA",
+        "B.Com",
+        "B.Tech"
+      ],
+      "recommended_learning": [
+        "Business Fundamentals",
+        "Financial Management",
+        "Leadership",
+        "Strategic Planning",
+        "Project Management",
+        "Business Case Studies"
+      ]
     },
     {
       "name": "Project Manager",
       "category": "Management",
       "description": "Plans projects, coordinates teams, manages timelines and ensures project goals are achieved.",
-      "technical_skills": ["Project Management", "Agile", "Scrum", "Jira", "Excel", "Risk Management"],
-      "soft_skills": ["Leadership", "Communication", "Organization", "Problem Solving"],
-      "qualifications": ["B.Tech", "BBA", "MBA", "MCA"],
-      "recommended_learning": ["Project Planning", "Agile Methodologies", "Scrum", "Risk Management", "Team Leadership", "Project Simulations"]
+      "technical_skills": [
+        "Project Management",
+        "Agile",
+        "Scrum",
+        "Jira",
+        "Excel",
+        "Risk Management"
+      ],
+      "soft_skills": [
+        "Leadership",
+        "Communication",
+        "Organization",
+        "Problem Solving"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "BBA",
+        "MBA",
+        "MCA"
+      ],
+      "recommended_learning": [
+        "Project Planning",
+        "Agile Methodologies",
+        "Scrum",
+        "Risk Management",
+        "Team Leadership",
+        "Project Simulations"
+      ]
     },
     {
       "name": "Operations Manager",
       "category": "Management",
       "description": "Improves daily business operations, manages resources and ensures efficient organizational processes.",
-      "technical_skills": ["Excel", "Data Analysis", "Process Optimization", "Project Management", "Operations Management"],
-      "soft_skills": ["Leadership", "Decision Making", "Problem Solving", "Communication"],
-      "qualifications": ["BBA", "MBA", "B.Tech", "B.Com"],
-      "recommended_learning": ["Operations Management", "Business Analytics", "Process Improvement", "Supply Chain Fundamentals", "Leadership", "Operations Case Studies"]
+      "technical_skills": [
+        "Excel",
+        "Data Analysis",
+        "Process Optimization",
+        "Project Management",
+        "Operations Management"
+      ],
+      "soft_skills": [
+        "Leadership",
+        "Decision Making",
+        "Problem Solving",
+        "Communication"
+      ],
+      "qualifications": [
+        "BBA",
+        "MBA",
+        "B.Tech",
+        "B.Com"
+      ],
+      "recommended_learning": [
+        "Operations Management",
+        "Business Analytics",
+        "Process Improvement",
+        "Supply Chain Fundamentals",
+        "Leadership",
+        "Operations Case Studies"
+      ]
     },
-
     {
       "name": "UI/UX Designer",
       "category": "Design",
       "description": "Designs user-friendly digital experiences by researching user needs and creating intuitive interfaces.",
-      "technical_skills": ["Figma", "Wireframing", "Prototyping", "UI Design", "UX Research", "Adobe XD", "HTML", "CSS"],
-      "soft_skills": ["Creativity", "Empathy", "Communication", "Problem Solving"],
-      "qualifications": ["B.Des", "B.Tech", "B.Sc", "BFA"],
-      "recommended_learning": ["Design Fundamentals", "Figma", "Wireframing", "Prototyping", "UX Research", "Portfolio Projects"]
+      "technical_skills": [
+        "Figma",
+        "Wireframing",
+        "Prototyping",
+        "UI Design",
+        "UX Research",
+        "Adobe XD",
+        "HTML",
+        "CSS"
+      ],
+      "soft_skills": [
+        "Creativity",
+        "Empathy",
+        "Communication",
+        "Problem Solving"
+      ],
+      "qualifications": [
+        "B.Des",
+        "B.Tech",
+        "B.Sc",
+        "BFA"
+      ],
+      "recommended_learning": [
+        "Design Fundamentals",
+        "Figma",
+        "Wireframing",
+        "Prototyping",
+        "UX Research",
+        "Portfolio Projects"
+      ]
     },
     {
       "name": "Graphic Designer",
       "category": "Design",
       "description": "Creates visual content and graphics for brands, websites, advertisements and digital media.",
-      "technical_skills": ["Adobe Photoshop", "Adobe Illustrator", "Canva", "Typography", "Color Theory", "Visual Design"],
-      "soft_skills": ["Creativity", "Communication", "Attention to Detail", "Time Management"],
-      "qualifications": ["B.Des", "BFA", "B.Sc", "12th"],
-      "recommended_learning": ["Design Fundamentals", "Typography", "Color Theory", "Photoshop", "Illustrator", "Creative Portfolio"]
+      "technical_skills": [
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "Canva",
+        "Typography",
+        "Color Theory",
+        "Visual Design"
+      ],
+      "soft_skills": [
+        "Creativity",
+        "Communication",
+        "Attention to Detail",
+        "Time Management"
+      ],
+      "qualifications": [
+        "B.Des",
+        "BFA",
+        "B.Sc",
+        "12th"
+      ],
+      "recommended_learning": [
+        "Design Fundamentals",
+        "Typography",
+        "Color Theory",
+        "Photoshop",
+        "Illustrator",
+        "Creative Portfolio"
+      ]
     },
     {
       "name": "Product Designer",
       "category": "Design",
       "description": "Designs complete product experiences by combining user research, visual design and product thinking.",
-      "technical_skills": ["Figma", "Prototyping", "UX Research", "UI Design", "Wireframing", "Product Strategy", "Design Systems"],
-      "soft_skills": ["Creativity", "Empathy", "Critical Thinking", "Communication"],
-      "qualifications": ["B.Des", "B.Tech", "B.Sc", "BFA"],
-      "recommended_learning": ["Design Thinking", "User Research", "Figma", "Prototyping", "Product Design", "Case Study Projects"]
+      "technical_skills": [
+        "Figma",
+        "Prototyping",
+        "UX Research",
+        "UI Design",
+        "Wireframing",
+        "Product Strategy",
+        "Design Systems"
+      ],
+      "soft_skills": [
+        "Creativity",
+        "Empathy",
+        "Critical Thinking",
+        "Communication"
+      ],
+      "qualifications": [
+        "B.Des",
+        "B.Tech",
+        "B.Sc",
+        "BFA"
+      ],
+      "recommended_learning": [
+        "Design Thinking",
+        "User Research",
+        "Figma",
+        "Prototyping",
+        "Product Design",
+        "Case Study Projects"
+      ]
     },
-
     {
       "name": "Marketing Executive",
       "category": "Marketing",
       "description": "Develops and executes marketing campaigns to promote products, services and brands.",
-      "technical_skills": ["Digital Marketing", "Market Research", "Social Media Marketing", "SEO", "Content Marketing", "Google Analytics"],
-      "soft_skills": ["Communication", "Creativity", "Persuasion", "Time Management"],
-      "qualifications": ["BBA", "MBA", "B.Com", "BA"],
-      "recommended_learning": ["Marketing Fundamentals", "Market Research", "Digital Marketing", "Brand Management", "Campaign Planning", "Marketing Projects"]
+      "technical_skills": [
+        "Digital Marketing",
+        "Market Research",
+        "Social Media Marketing",
+        "SEO",
+        "Content Marketing",
+        "Google Analytics"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Creativity",
+        "Persuasion",
+        "Time Management"
+      ],
+      "qualifications": [
+        "BBA",
+        "MBA",
+        "B.Com",
+        "BA"
+      ],
+      "recommended_learning": [
+        "Marketing Fundamentals",
+        "Market Research",
+        "Digital Marketing",
+        "Brand Management",
+        "Campaign Planning",
+        "Marketing Projects"
+      ]
     },
     {
       "name": "SEO Analyst",
       "category": "Marketing",
       "description": "Improves website visibility in search engines through keyword research, technical SEO and content optimization.",
-      "technical_skills": ["SEO", "Keyword Research", "Google Analytics", "Google Search Console", "Technical SEO", "Content Optimization", "HTML"],
-      "soft_skills": ["Analytical Thinking", "Research", "Problem Solving", "Communication"],
-      "qualifications": ["BBA", "BCA", "B.Tech", "BA", "B.Com"],
-      "recommended_learning": ["SEO Fundamentals", "Keyword Research", "On-Page SEO", "Technical SEO", "Google Search Console", "SEO Audits"]
+      "technical_skills": [
+        "SEO",
+        "Keyword Research",
+        "Google Analytics",
+        "Google Search Console",
+        "Technical SEO",
+        "Content Optimization",
+        "HTML"
+      ],
+      "soft_skills": [
+        "Analytical Thinking",
+        "Research",
+        "Problem Solving",
+        "Communication"
+      ],
+      "qualifications": [
+        "BBA",
+        "BCA",
+        "B.Tech",
+        "BA",
+        "B.Com"
+      ],
+      "recommended_learning": [
+        "SEO Fundamentals",
+        "Keyword Research",
+        "On-Page SEO",
+        "Technical SEO",
+        "Google Search Console",
+        "SEO Audits"
+      ]
     },
     {
       "name": "Digital Marketing Specialist",
       "category": "Marketing",
       "description": "Plans and manages online marketing campaigns across search engines, social media, email and other digital channels.",
-      "technical_skills": ["SEO", "SEM", "Google Ads", "Social Media Marketing", "Email Marketing", "Google Analytics", "Content Marketing"],
-      "soft_skills": ["Creativity", "Communication", "Analytical Thinking", "Adaptability"],
-      "qualifications": ["BBA", "MBA", "B.Com", "BCA", "BA"],
-      "recommended_learning": ["Digital Marketing Fundamentals", "Google Ads", "SEO", "Social Media Strategy", "Email Marketing", "Campaign Analytics"]
+      "technical_skills": [
+        "SEO",
+        "SEM",
+        "Google Ads",
+        "Social Media Marketing",
+        "Email Marketing",
+        "Google Analytics",
+        "Content Marketing"
+      ],
+      "soft_skills": [
+        "Creativity",
+        "Communication",
+        "Analytical Thinking",
+        "Adaptability"
+      ],
+      "qualifications": [
+        "BBA",
+        "MBA",
+        "B.Com",
+        "BCA",
+        "BA"
+      ],
+      "recommended_learning": [
+        "Digital Marketing Fundamentals",
+        "Google Ads",
+        "SEO",
+        "Social Media Strategy",
+        "Email Marketing",
+        "Campaign Analytics"
+      ]
+    },
+    {
+      "name": "AI Engineer",
+      "category": "AI/ML",
+      "description": "Develops AI-powered applications and intelligent systems using machine learning and generative AI.",
+      "technical_skills": [
+        "Python",
+        "Artificial Intelligence",
+        "Machine Learning",
+        "NLP",
+        "LLM",
+        "TensorFlow",
+        "PyTorch",
+        "Generative AI"
+      ],
+      "soft_skills": [
+        "Problem Solving",
+        "Analytical Thinking",
+        "Research"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "B.E.",
+        "B.Sc",
+        "M.Tech",
+        "M.Sc"
+      ],
+      "recommended_learning": [
+        "Python and Machine Learning",
+        "Deep Learning",
+        "Natural Language Processing",
+        "Large Language Models",
+        "Build AI-powered applications"
+      ],
+      "career_guidance": {
+        "roadmap": [
+          {
+            "level": "Beginner",
+            "duration": "1-2 months",
+            "topics": [
+              "Python programming",
+              "Linear algebra and statistics",
+              "Machine learning basics",
+              "NumPy and Pandas"
+            ]
+          },
+          {
+            "level": "Intermediate",
+            "duration": "2-3 months",
+            "topics": [
+              "Scikit-learn",
+              "Deep learning fundamentals",
+              "Neural networks",
+              "NLP and computer vision"
+            ]
+          },
+          {
+            "level": "Advanced",
+            "duration": "2-3 months",
+            "topics": [
+              "LLMs and generative AI",
+              "RAG and vector databases",
+              "Model deployment",
+              "AI evaluation and monitoring"
+            ]
+          }
+        ],
+        "study_materials": [
+          {
+            "name": "Python",
+            "url": "https://docs.python.org/3/tutorial/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Scikit-learn",
+            "url": "https://scikit-learn.org/stable/user_guide.html",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "PyTorch Tutorials",
+            "url": "https://pytorch.org/tutorials/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Hugging Face Course",
+            "url": "https://huggingface.co/learn",
+            "type": "Official learning resource"
+          }
+        ],
+        "projects": [
+          {
+            "name": "Spam Classifier",
+            "level": "Beginner",
+            "description": "Train a text classification model."
+          },
+          {
+            "name": "Image Recognition App",
+            "level": "Intermediate",
+            "description": "Build and deploy an image classifier."
+          },
+          {
+            "name": "RAG Assistant",
+            "level": "Advanced",
+            "description": "Build a document-question-answering AI application."
+          }
+        ],
+        "interview_preparation": {
+          "topics": [
+            "Python",
+            "ML algorithms",
+            "Neural networks",
+            "Transformers",
+            "LLMs",
+            "Model deployment"
+          ],
+          "questions": [
+            "Explain the core concepts and tools used in this career.",
+            "Describe a practical project you have completed.",
+            "How would you debug and solve a real-world problem?",
+            "How do you ensure quality, security and reliability?",
+            "Explain a technical challenge you faced and how you solved it."
+          ]
+        },
+        "certifications": [
+          "Microsoft Azure AI Fundamentals",
+          "AWS Certified AI Practitioner",
+          "Google Cloud Professional Machine Learning Engineer"
+        ],
+        "career_progression": [
+          "Junior AI Engineer",
+          "AI Engineer",
+          "Senior AI Engineer",
+          "AI Architect"
+        ]
+      }
+    },
+    {
+      "name": "Automation Engineer",
+      "category": "Software Development",
+      "description": "Builds automated testing and workflow systems to improve software quality and operational efficiency.",
+      "technical_skills": [
+        "Python",
+        "Java",
+        "Selenium",
+        "Automation Testing",
+        "Software Testing",
+        "CI/CD",
+        "Agile"
+      ],
+      "soft_skills": [
+        "Attention to Detail",
+        "Problem Solving",
+        "Communication"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "B.E.",
+        "B.Sc",
+        "MCA"
+      ],
+      "recommended_learning": [
+        "Programming Fundamentals",
+        "Software Testing",
+        "Selenium Automation",
+        "Automation Frameworks",
+        "CI/CD Pipelines"
+      ],
+      "career_guidance": {
+        "roadmap": [
+          {
+            "level": "Beginner",
+            "duration": "1-2 months",
+            "topics": [
+              "Python scripting",
+              "Linux basics",
+              "Programming fundamentals",
+              "Git"
+            ]
+          },
+          {
+            "level": "Intermediate",
+            "duration": "2-3 months",
+            "topics": [
+              "Automation frameworks",
+              "Selenium or Playwright",
+              "API testing",
+              "CI/CD basics"
+            ]
+          },
+          {
+            "level": "Advanced",
+            "duration": "2-3 months",
+            "topics": [
+              "Test architecture",
+              "Parallel test execution",
+              "Docker",
+              "Continuous testing"
+            ]
+          }
+        ],
+        "study_materials": [
+          {
+            "name": "Python Tutorial",
+            "url": "https://docs.python.org/3/tutorial/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Selenium Documentation",
+            "url": "https://www.selenium.dev/documentation/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Playwright Documentation",
+            "url": "https://playwright.dev/docs/intro",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "GitHub Actions",
+            "url": "https://docs.github.com/en/actions",
+            "type": "Official learning resource"
+          }
+        ],
+        "projects": [
+          {
+            "name": "File Automation Tool",
+            "level": "Beginner",
+            "description": "Automate file organization and repetitive tasks."
+          },
+          {
+            "name": "Web Testing Suite",
+            "level": "Intermediate",
+            "description": "Automate browser testing for a sample website."
+          },
+          {
+            "name": "CI Test Pipeline",
+            "level": "Advanced",
+            "description": "Run automated tests through a CI/CD pipeline."
+          }
+        ],
+        "interview_preparation": {
+          "topics": [
+            "Python",
+            "Selenium",
+            "Playwright",
+            "API testing",
+            "CI/CD",
+            "Test design"
+          ],
+          "questions": [
+            "Explain the core concepts and tools used in this career.",
+            "Describe a practical project you have completed.",
+            "How would you debug and solve a real-world problem?",
+            "How do you ensure quality, security and reliability?",
+            "Explain a technical challenge you faced and how you solved it."
+          ]
+        },
+        "certifications": [
+          "ISTQB Foundation Level",
+          "ISTQB Test Automation Engineer",
+          "Microsoft Azure Fundamentals"
+        ],
+        "career_progression": [
+          "Automation Tester",
+          "Automation Engineer",
+          "Senior Automation Engineer",
+          "Automation Architect"
+        ]
+      }
+    },
+    {
+      "name": "Cloud Engineer",
+      "category": "Cloud Computing",
+      "description": "Designs, deploys and maintains cloud infrastructure and services.",
+      "technical_skills": [
+        "AWS",
+        "Microsoft Azure",
+        "GCP",
+        "Linux",
+        "Networking",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "Python"
+      ],
+      "soft_skills": [
+        "Problem Solving",
+        "Troubleshooting",
+        "Communication"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "B.E.",
+        "B.Sc",
+        "MCA"
+      ],
+      "recommended_learning": [
+        "Linux and Networking",
+        "Cloud Fundamentals",
+        "AWS or Azure",
+        "Docker and Kubernetes",
+        "Terraform and Infrastructure as Code"
+      ],
+      "career_guidance": {
+        "roadmap": [
+          {
+            "level": "Beginner",
+            "duration": "1-2 months",
+            "topics": [
+              "Networking fundamentals",
+              "Linux",
+              "Python basics",
+              "Cloud concepts"
+            ]
+          },
+          {
+            "level": "Intermediate",
+            "duration": "2-3 months",
+            "topics": [
+              "AWS or Azure services",
+              "Virtual machines",
+              "Storage and databases",
+              "Identity and access management"
+            ]
+          },
+          {
+            "level": "Advanced",
+            "duration": "2-3 months",
+            "topics": [
+              "Cloud architecture",
+              "Infrastructure as Code",
+              "Containers",
+              "Monitoring and security"
+            ]
+          }
+        ],
+        "study_materials": [
+          {
+            "name": "AWS Skill Builder",
+            "url": "https://skillbuilder.aws/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Microsoft Azure Training",
+            "url": "https://learn.microsoft.com/en-us/training/azure/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Google Cloud Training",
+            "url": "https://cloud.google.com/learn/training",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Terraform Tutorials",
+            "url": "https://developer.hashicorp.com/terraform/tutorials",
+            "type": "Official learning resource"
+          }
+        ],
+        "projects": [
+          {
+            "name": "Host a Website",
+            "level": "Beginner",
+            "description": "Deploy a static website on a cloud platform."
+          },
+          {
+            "name": "Cloud Database App",
+            "level": "Intermediate",
+            "description": "Connect a web application to a managed database."
+          },
+          {
+            "name": "Infrastructure Automation",
+            "level": "Advanced",
+            "description": "Provision cloud infrastructure using Terraform."
+          }
+        ],
+        "interview_preparation": {
+          "topics": [
+            "Networking",
+            "IAM",
+            "Cloud storage",
+            "Virtual networks",
+            "Terraform",
+            "High availability"
+          ],
+          "questions": [
+            "Explain the core concepts and tools used in this career.",
+            "Describe a practical project you have completed.",
+            "How would you debug and solve a real-world problem?",
+            "How do you ensure quality, security and reliability?",
+            "Explain a technical challenge you faced and how you solved it."
+          ]
+        },
+        "certifications": [
+          "AWS Certified Solutions Architect - Associate",
+          "Microsoft Azure Administrator Associate",
+          "Google Associate Cloud Engineer"
+        ],
+        "career_progression": [
+          "Cloud Support Associate",
+          "Cloud Engineer",
+          "Senior Cloud Engineer",
+          "Cloud Architect"
+        ]
+      }
+    },
+    {
+      "name": "DevOps Engineer",
+      "category": "Cloud Computing",
+      "description": "Automates software delivery, deployment and infrastructure management.",
+      "technical_skills": [
+        "Linux",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "GCP",
+        "Terraform",
+        "Jenkins",
+        "Python",
+        "CI/CD",
+        "Git"
+      ],
+      "soft_skills": [
+        "Collaboration",
+        "Problem Solving",
+        "Analytical Thinking"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "B.E.",
+        "B.Sc",
+        "MCA"
+      ],
+      "recommended_learning": [
+        "Linux and Git",
+        "Shell Scripting and Python",
+        "Docker",
+        "Kubernetes",
+        "Jenkins and CI/CD",
+        "Cloud Platforms"
+      ],
+      "career_guidance": {
+        "roadmap": [
+          {
+            "level": "Beginner",
+            "duration": "1-2 months",
+            "topics": [
+              "Linux",
+              "Networking",
+              "Git and GitHub",
+              "Python or Bash scripting"
+            ]
+          },
+          {
+            "level": "Intermediate",
+            "duration": "2-3 months",
+            "topics": [
+              "Docker",
+              "CI/CD pipelines",
+              "Cloud fundamentals",
+              "Jenkins or GitHub Actions"
+            ]
+          },
+          {
+            "level": "Advanced",
+            "duration": "2-3 months",
+            "topics": [
+              "Kubernetes",
+              "Terraform",
+              "Monitoring and logging",
+              "Infrastructure automation"
+            ]
+          }
+        ],
+        "study_materials": [
+          {
+            "name": "Linux Journey",
+            "url": "https://linuxjourney.com/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Docker Get Started",
+            "url": "https://docs.docker.com/get-started/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Kubernetes Basics",
+            "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "GitHub Actions",
+            "url": "https://docs.github.com/en/actions",
+            "type": "Official learning resource"
+          }
+        ],
+        "projects": [
+          {
+            "name": "Automated Deployment",
+            "level": "Beginner",
+            "description": "Create a CI pipeline for a sample application."
+          },
+          {
+            "name": "Containerized Application",
+            "level": "Intermediate",
+            "description": "Package an application using Docker."
+          },
+          {
+            "name": "Kubernetes Deployment",
+            "level": "Advanced",
+            "description": "Deploy and monitor an application on Kubernetes."
+          }
+        ],
+        "interview_preparation": {
+          "topics": [
+            "Linux",
+            "Docker",
+            "Kubernetes",
+            "CI/CD",
+            "Terraform",
+            "Monitoring"
+          ],
+          "questions": [
+            "Explain the core concepts and tools used in this career.",
+            "Describe a practical project you have completed.",
+            "How would you debug and solve a real-world problem?",
+            "How do you ensure quality, security and reliability?",
+            "Explain a technical challenge you faced and how you solved it."
+          ]
+        },
+        "certifications": [
+          "AWS Certified Cloud Practitioner",
+          "Certified Kubernetes Application Developer",
+          "HashiCorp Terraform Associate"
+        ],
+        "career_progression": [
+          "DevOps Intern",
+          "DevOps Engineer",
+          "Senior DevOps Engineer",
+          "DevOps Architect"
+        ]
+      }
+    },
+    {
+      "name": "Embedded Systems Engineer",
+      "category": "Embedded Systems",
+      "description": "Develops software for embedded devices, microcontrollers and hardware-based systems.",
+      "technical_skills": [
+        "C",
+        "C++",
+        "Embedded C",
+        "Microcontrollers",
+        "RTOS",
+        "UART",
+        "I2C",
+        "SPI",
+        "Linux"
+      ],
+      "soft_skills": [
+        "Analytical Thinking",
+        "Debugging",
+        "Attention to Detail"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "B.E.",
+        "Electronics Engineering",
+        "M.Tech"
+      ],
+      "recommended_learning": [
+        "C and C++ Programming",
+        "Digital Electronics",
+        "Microcontrollers",
+        "Embedded C",
+        "Communication Protocols",
+        "RTOS"
+      ],
+      "career_guidance": {
+        "roadmap": [
+          {
+            "level": "Beginner",
+            "duration": "1-2 months",
+            "topics": [
+              "C and C++",
+              "Digital electronics",
+              "Microcontroller basics",
+              "Computer architecture"
+            ]
+          },
+          {
+            "level": "Intermediate",
+            "duration": "2-3 months",
+            "topics": [
+              "Arduino or ESP32",
+              "Embedded C",
+              "UART, SPI and I2C",
+              "Sensors and actuators"
+            ]
+          },
+          {
+            "level": "Advanced",
+            "duration": "2-3 months",
+            "topics": [
+              "RTOS",
+              "Embedded Linux",
+              "Device drivers",
+              "Power and memory optimization"
+            ]
+          }
+        ],
+        "study_materials": [
+          {
+            "name": "Arduino Documentation",
+            "url": "https://docs.arduino.cc/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "ESP-IDF Programming Guide",
+            "url": "https://docs.espressif.com/projects/esp-idf/en/stable/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "FreeRTOS Documentation",
+            "url": "https://www.freertos.org/Documentation/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Linux Kernel Documentation",
+            "url": "https://docs.kernel.org/",
+            "type": "Official learning resource"
+          }
+        ],
+        "projects": [
+          {
+            "name": "Temperature Monitor",
+            "level": "Beginner",
+            "description": "Read sensor data using a microcontroller."
+          },
+          {
+            "name": "Smart Home Controller",
+            "level": "Intermediate",
+            "description": "Control devices using sensors and wireless communication."
+          },
+          {
+            "name": "RTOS-Based Device",
+            "level": "Advanced",
+            "description": "Build a multitasking embedded application."
+          }
+        ],
+        "interview_preparation": {
+          "topics": [
+            "C pointers",
+            "Microcontrollers",
+            "Interrupts",
+            "Memory management",
+            "Communication protocols",
+            "RTOS"
+          ],
+          "questions": [
+            "Explain the core concepts and tools used in this career.",
+            "Describe a practical project you have completed.",
+            "How would you debug and solve a real-world problem?",
+            "How do you ensure quality, security and reliability?",
+            "Explain a technical challenge you faced and how you solved it."
+          ]
+        },
+        "certifications": [
+          "Arm Accredited Engineer",
+          "Certified LabVIEW Associate Developer",
+          "Linux Foundation training certificates"
+        ],
+        "career_progression": [
+          "Embedded Developer",
+          "Embedded Systems Engineer",
+          "Senior Embedded Engineer",
+          "Embedded Systems Architect"
+        ]
+      }
+    },
+    {
+      "name": "IT Support Engineer",
+      "category": "IT Support",
+      "description": "Maintains computer systems, troubleshoots technical issues and supports users and IT infrastructure.",
+      "technical_skills": [
+        "Troubleshooting",
+        "Networking",
+        "Linux",
+        "Windows",
+        "Desktop Support",
+        "Hardware Support",
+        "IT Helpdesk"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Patience",
+        "Problem Solving"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "B.E.",
+        "BCA",
+        "B.Sc",
+        "Diploma"
+      ],
+      "recommended_learning": [
+        "Computer Hardware Fundamentals",
+        "Operating Systems",
+        "Networking Basics",
+        "Linux and Windows Administration",
+        "IT Support Tools"
+      ],
+      "career_guidance": {
+        "roadmap": [
+          {
+            "level": "Beginner",
+            "duration": "1-2 months",
+            "topics": [
+              "Computer hardware",
+              "Windows and Linux basics",
+              "Networking fundamentals",
+              "Troubleshooting"
+            ]
+          },
+          {
+            "level": "Intermediate",
+            "duration": "2-3 months",
+            "topics": [
+              "Operating system administration",
+              "Active Directory basics",
+              "Help desk tools",
+              "System configuration"
+            ]
+          },
+          {
+            "level": "Advanced",
+            "duration": "2-3 months",
+            "topics": [
+              "Network troubleshooting",
+              "IT security",
+              "Backup and recovery",
+              "Cloud support"
+            ]
+          }
+        ],
+        "study_materials": [
+          {
+            "name": "Microsoft Learn",
+            "url": "https://learn.microsoft.com/en-us/training/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Cisco Skills for All",
+            "url": "https://skillsforall.com/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Ubuntu Documentation",
+            "url": "https://help.ubuntu.com/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "CompTIA ITF+ Resources",
+            "url": "https://www.comptia.org/",
+            "type": "Official learning resource"
+          }
+        ],
+        "projects": [
+          {
+            "name": "PC Troubleshooting Guide",
+            "level": "Beginner",
+            "description": "Document common hardware and software fixes."
+          },
+          {
+            "name": "Small Office Network",
+            "level": "Intermediate",
+            "description": "Configure a basic network and troubleshoot connectivity."
+          },
+          {
+            "name": "IT Help Desk Lab",
+            "level": "Advanced",
+            "description": "Create a ticketing and system-support practice environment."
+          }
+        ],
+        "interview_preparation": {
+          "topics": [
+            "Hardware",
+            "TCP/IP",
+            "DNS and DHCP",
+            "Windows administration",
+            "Linux commands",
+            "Troubleshooting"
+          ],
+          "questions": [
+            "Explain the core concepts and tools used in this career.",
+            "Describe a practical project you have completed.",
+            "How would you debug and solve a real-world problem?",
+            "How do you ensure quality, security and reliability?",
+            "Explain a technical challenge you faced and how you solved it."
+          ]
+        },
+        "certifications": [
+          "CompTIA A+",
+          "CompTIA Network+",
+          "Microsoft 365 Certified: Fundamentals"
+        ],
+        "career_progression": [
+          "IT Support Technician",
+          "IT Support Engineer",
+          "Senior Systems Administrator",
+          "IT Operations Manager"
+        ]
+      }
+    },
+    {
+      "name": "Penetration Tester",
+      "category": "Cybersecurity",
+      "description": "Tests applications and systems for security vulnerabilities through authorized security assessments.",
+      "technical_skills": [
+        "Networking",
+        "Linux",
+        "Python",
+        "Penetration Testing",
+        "Burp Suite",
+        "OWASP",
+        "Web Application Security",
+        "API Security"
+      ],
+      "soft_skills": [
+        "Analytical Thinking",
+        "Ethical Judgment",
+        "Problem Solving"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "B.E.",
+        "BCA",
+        "B.Sc",
+        "MCA"
+      ],
+      "recommended_learning": [
+        "Networking and Linux",
+        "Web Security Fundamentals",
+        "OWASP Top 10",
+        "Burp Suite",
+        "Practice in Authorized Security Labs"
+      ],
+      "career_guidance": {
+        "roadmap": [
+          {
+            "level": "Beginner",
+            "duration": "1-2 months",
+            "topics": [
+              "Networking",
+              "Linux commands",
+              "Python basics",
+              "Web fundamentals"
+            ]
+          },
+          {
+            "level": "Intermediate",
+            "duration": "2-3 months",
+            "topics": [
+              "Web security",
+              "OWASP Top 10",
+              "Reconnaissance",
+              "Vulnerability assessment"
+            ]
+          },
+          {
+            "level": "Advanced",
+            "duration": "2-3 months",
+            "topics": [
+              "Penetration testing methodology",
+              "Reporting and remediation",
+              "Active Directory security",
+              "Advanced web testing"
+            ]
+          }
+        ],
+        "study_materials": [
+          {
+            "name": "PortSwigger Web Security Academy",
+            "url": "https://portswigger.net/web-security",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "OWASP Web Security Testing Guide",
+            "url": "https://owasp.org/www-project-web-security-testing-guide/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "TryHackMe",
+            "url": "https://tryhackme.com/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Kali Linux Documentation",
+            "url": "https://www.kali.org/docs/",
+            "type": "Official learning resource"
+          }
+        ],
+        "projects": [
+          {
+            "name": "Web Security Lab",
+            "level": "Beginner",
+            "description": "Practice safely on an intentionally vulnerable local application."
+          },
+          {
+            "name": "Vulnerability Report",
+            "level": "Intermediate",
+            "description": "Assess a legal training lab and document findings."
+          },
+          {
+            "name": "Full Lab Assessment",
+            "level": "Advanced",
+            "description": "Perform a structured assessment in an authorized lab."
+          }
+        ],
+        "interview_preparation": {
+          "topics": [
+            "OWASP Top 10",
+            "HTTP",
+            "Burp Suite",
+            "Linux",
+            "Common vulnerabilities",
+            "Responsible disclosure"
+          ],
+          "questions": [
+            "Explain the core concepts and tools used in this career.",
+            "Describe a practical project you have completed.",
+            "How would you debug and solve a real-world problem?",
+            "How do you ensure quality, security and reliability?",
+            "Explain a technical challenge you faced and how you solved it."
+          ]
+        },
+        "certifications": [
+          "CompTIA PenTest+",
+          "OffSec OSCP",
+          "GIAC Penetration Tester"
+        ],
+        "career_progression": [
+          "Junior Penetration Tester",
+          "Penetration Tester",
+          "Senior Security Consultant",
+          "Red Team Lead"
+        ]
+      }
+    },
+    {
+      "name": "SOC Analyst",
+      "category": "Cybersecurity",
+      "description": "Monitors security alerts, investigates threats and helps protect organizational systems.",
+      "technical_skills": [
+        "Networking",
+        "Linux",
+        "SIEM",
+        "Splunk",
+        "Microsoft Sentinel",
+        "Incident Response",
+        "Threat Intelligence",
+        "Log Analysis"
+      ],
+      "soft_skills": [
+        "Attention to Detail",
+        "Analytical Thinking",
+        "Communication"
+      ],
+      "qualifications": [
+        "B.Tech",
+        "B.E.",
+        "BCA",
+        "B.Sc",
+        "MCA"
+      ],
+      "recommended_learning": [
+        "Networking Fundamentals",
+        "Linux",
+        "Cybersecurity Fundamentals",
+        "SIEM Tools",
+        "Log Analysis",
+        "Incident Response"
+      ],
+      "career_guidance": {
+        "roadmap": [
+          {
+            "level": "Beginner",
+            "duration": "1-2 months",
+            "topics": [
+              "Networking",
+              "Linux and Windows logs",
+              "Security fundamentals",
+              "Basic scripting"
+            ]
+          },
+          {
+            "level": "Intermediate",
+            "duration": "2-3 months",
+            "topics": [
+              "SIEM platforms",
+              "Log correlation",
+              "Alert triage",
+              "Incident handling"
+            ]
+          },
+          {
+            "level": "Advanced",
+            "duration": "2-3 months",
+            "topics": [
+              "Threat hunting",
+              "Detection engineering",
+              "Digital forensics",
+              "MITRE ATT&CK"
+            ]
+          }
+        ],
+        "study_materials": [
+          {
+            "name": "Microsoft Security Learning",
+            "url": "https://learn.microsoft.com/en-us/training/security/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "MITRE ATT&CK",
+            "url": "https://attack.mitre.org/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "CyberDefenders",
+            "url": "https://cyberdefenders.org/",
+            "type": "Official learning resource"
+          },
+          {
+            "name": "Splunk Education",
+            "url": "https://www.splunk.com/en_us/training.html",
+            "type": "Official learning resource"
+          }
+        ],
+        "projects": [
+          {
+            "name": "Windows Log Investigation",
+            "level": "Beginner",
+            "description": "Investigate sample Windows event logs."
+          },
+          {
+            "name": "SIEM Alert Dashboard",
+            "level": "Intermediate",
+            "description": "Build dashboards and rules using sample security logs."
+          },
+          {
+            "name": "Threat Hunting Exercise",
+            "level": "Advanced",
+            "description": "Investigate a simulated incident using a security lab."
+          }
+        ],
+        "interview_preparation": {
+          "topics": [
+            "SIEM",
+            "Log analysis",
+            "Incident response",
+            "MITRE ATT&CK",
+            "IOC analysis",
+            "Threat hunting"
+          ],
+          "questions": [
+            "Explain the core concepts and tools used in this career.",
+            "Describe a practical project you have completed.",
+            "How would you debug and solve a real-world problem?",
+            "How do you ensure quality, security and reliability?",
+            "Explain a technical challenge you faced and how you solved it."
+          ]
+        },
+        "certifications": [
+          "CompTIA Security+",
+          "CompTIA CySA+",
+          "Microsoft Security Operations Analyst Associate"
+        ],
+        "career_progression": [
+          "SOC Analyst L1",
+          "SOC Analyst L2",
+          "Senior SOC Analyst",
+          "SOC Manager"
+        ]
+      }
     }
-
-
-
-
-
   ]
-  
 }
-

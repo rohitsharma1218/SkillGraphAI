@@ -1,0 +1,41 @@
+{
+    "accuracy": 0.38511782786885246,
+    "weighted_f1": 0.384661901268719,
+    "macro_f1": 0.3943356999522568,
+    "top_3_accuracy": 1.0,
+    "features": [
+        "University_Year",
+        "Major",
+        "Attendance_Percentage",
+        "Study_Hours_Per_Week",
+        "CGPA",
+        "Academic_Performance",
+        "Programming_Skill",
+        "Projects_Completed",
+        "Certifications",
+        "Hackathons",
+        "Leadership_Experience",
+        "Communication_Skills",
+        "Teamwork",
+        "Problem_Solving",
+        "English_Proficiency"
+    ],
+    "classes": [
+        "AI Engineer",
+        "Automation Engineer",
+        "Backend Developer",
+        "Business Analyst",
+        "Cloud Engineer",
+        "Cybersecurity Analyst",
+        "Data Analyst",
+        "Data Scientist",
+        "DevOps Engineer",
+        "Embedded Systems Engineer",
+        "Full Stack Developer",
+        "IT Support Engineer",
+        "Machine Learning Engineer",
+        "Penetration Tester",
+        "SOC Analyst",
+        "Software Engineer"
+    ]
+}

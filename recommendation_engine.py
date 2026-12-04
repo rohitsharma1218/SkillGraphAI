@@ -1,181 +1,71 @@
 
-import json
 from pathlib import Path
+import json
+import joblib
+import pandas as pd
 
-ROOT = Path(__file__).resolve().parent
-CAREER_FILE = ROOT / "career_data" / "career_knowledge.json"
+
+BASE_DIR = Path(__file__).resolve().parent
+MODEL_PATH = BASE_DIR / "models" / "student_career_model.joblib"
+
+model = joblib.load(MODEL_PATH)
+CAREER_DATA_PATH = BASE_DIR / "career_data" / "career_knowledge.json"
+
+with open(CAREER_DATA_PATH, "r", encoding="utf-8") as f:
+    career_data = json.load(f)
+
+CAREER_PROFILES = {
+    career["name"]: career
+    for career in career_data["careers"]
+}
+
+MODEL_FEATURES = [
+    "University_Year",
+    "Major",
+    "Attendance_Percentage",
+    "Study_Hours_Per_Week",
+    "CGPA",
+    "Academic_Performance",
+    "Programming_Skill",
+    "Projects_Completed",
+    "Certifications",
+    "Hackathons",
+    "Leadership_Experience",
+    "Communication_Skills",
+    "Teamwork",
+    "Problem_Solving",
+    "English_Proficiency",
+]
 
 
-def load_careers():
-    with open(CAREER_FILE, "r", encoding="utf-8") as file:
-        data = json.load(file)
 
-    return data["careers"]
+def recommend_careers(profile):
 
-def calculate_skill_match(user_skills, career_skills):
-    user_skills = {
-        skill.strip().lower() for skill in user_skills if skill.strip()
-    }
-
-    career_skills = {
-        skill.strip().lower() for skill in career_skills
-    }
-
-    if not career_skills:
-        return 0, []
-
-    matched_skills = user_skills.intersection(career_skills)
-    missing_skills = career_skills - user_skills
-
-    match_percentage = round(
-        (len(matched_skills) / len(career_skills)) * 100, 2
+    input_data = pd.DataFrame(
+        [[profile.get(feature) for feature in MODEL_FEATURES]],
+        columns=MODEL_FEATURES
     )
 
-    return match_percentage, sorted(missing_skills)
+    probabilities = model.predict_proba(input_data)[0]
 
-def calculate_interest_match(user_interest, career_category):
-    if not user_interest:
-        return 0
-
-    user_interest = user_interest.strip().lower()
-    career_category = career_category.strip().lower()
-
-    if user_interest == career_category:
-        return 100
-
-    return 0
-
-def calculate_education_match(user_qualification, career_qualifications):
-    if not user_qualification:
-        return 50
-
-    user_qualification = user_qualification.strip().lower()
-
-    career_qualifications = [
-        qualification.lower()
-        for qualification in career_qualifications
-    ]
-
-    if user_qualification in career_qualifications:
-        return 100
-
-    return 40
-
-def convert_to_list(value):
-    """Convert a string or list into a clean list of values."""
-    if not value:
-        return []
-
-    if isinstance(value, list):
-        return [str(item).strip() for item in value if str(item).strip()]
-
-    return [
-        item.strip()
-        for item in str(value).replace(";", ",").split(",")
-        if item.strip()
-    ]
-
-
-def get_stage_guidance(academic_level):
-    """Provide guidance based on the user's current career stage."""
-
-    stage = str(academic_level).strip().lower()
-
-    if "student" in stage:
-        return [
-            "Build strong programming and fundamental skills.",
-            "Complete practical projects related to your target career.",
-            "Look for internships, workshops and hackathons."
-        ]
-
-    elif "graduate" in stage:
-        return [
-            "Build a professional portfolio and resume.",
-            "Work on industry-level projects.",
-            "Apply for entry-level jobs and internships."
-        ]
-
-    elif "professional" in stage:
-        return [
-            "Strengthen advanced and specialized skills.",
-            "Build experience with real-world projects.",
-            "Explore certifications and career advancement opportunities."
-        ]
-
-    return [
-        "Build relevant technical skills.",
-        "Complete practical projects.",
-        "Explore learning and career opportunities."
-    ]
-
-
-def recommend_careers(profile, top_n=5):
-    """Generate career recommendations using profile matching."""
-
-    careers = load_careers()
-
-    user_skills = convert_to_list(
-        profile.get("Technical_Skills", [])
-    )
-
-    user_interest = profile.get("Fields_of_Interest", "")
-
-    user_qualification = profile.get(
-        "Highest_qualification", ""
-    )
-
-    academic_level = profile.get(
-        "Current_Academic_Level", ""
-    )
+    ranked_indices = probabilities.argsort()[::-1][:3]
 
     recommendations = []
 
-    for career in careers:
+    for index in ranked_indices:
+        career = model.classes_[index]
 
-        skill_score, missing_skills = calculate_skill_match(
-            user_skills,
-            career["technical_skills"]
-        )
-
-        interest_score = calculate_interest_match(
-            user_interest,
-            career["category"]
-        )
-
-        education_score = calculate_education_match(
-            user_qualification,
-            career["qualifications"]
-        )
-
-        # Weighted recommendation score
-        final_score = (
-            skill_score * 0.60
-            + interest_score * 0.25
-            + education_score * 0.15
-        )
-
-        matched_skills = sorted(
-            set(skill.lower() for skill in user_skills)
-            & set(skill.lower() for skill in career["technical_skills"])
-        )
+        career_info = CAREER_PROFILES.get(str(career), {})
 
         recommendations.append({
-            "career": career["name"],
-            "category": career["category"],
-            "description": career["description"],
-            "match_percentage": round(final_score, 2),
-            "skill_match": skill_score,
-            "interest_match": interest_score,
-            "education_match": education_score,
-            "matched_skills": matched_skills,
-            "missing_skills": missing_skills,
-            "recommended_learning": career["recommended_learning"],
-            "guidance": get_stage_guidance(academic_level)
+            "career": str(career),
+            "match_percentage": round(
+                float(probabilities[index]) * 100, 2
+            ),
+            "description": career_info.get("description", ""),
+            "technical_skills": career_info.get("technical_skills", []),
+            "soft_skills": career_info.get("soft_skills", []),
+            "career_guidance": career_info.get("career_guidance", {})
         })
 
-    recommendations.sort(
-        key=lambda item: item["match_percentage"],
-        reverse=True
-    )
-
-    return recommendations[:top_n]
+    return recommendations

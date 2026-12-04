@@ -1,106 +1,93 @@
-import csv
-import re
+
 from pathlib import Path
+import pandas as pd
+import json
 
 ROOT = Path(__file__).resolve().parent
-INPUT_FILE = ROOT / "data" / "raw" / "Career_Path_Dataset_with_Career.csv"
-OUTPUT_DIR = ROOT / "data" / "processed"
-CLEAN_FILE = OUTPUT_DIR / "cleaned_career_dataset.csv"
-OPTIONS_FILE = OUTPUT_DIR / "skill_options.csv"
+RAW = ROOT / "data" / "raw"
+PROCESSED = ROOT / "data" / "processed"
+JOB_MARKET = ROOT / "data" / "job_market"
 
-TARGET = "Suggested_Career_Path"
-DROP_COLUMNS = {"Age", "Gender", "Location"}
+PROCESSED.mkdir(parents=True, exist_ok=True)
 
-SKILL_FIELDS = {
-    "Technical skill": "Technical_Skills",
-    "Soft skill": "Soft_Skills",
-    "Language": "Languages_Known",
-    "Certification": "Certifications",
-    "Skill gained": "Skills_Gained",
-}
+def load_csv(path):
+    if not path.exists():
+        print(f"Missing: {path}")
+        return None
 
-EMPTY_VALUES = {"", "none", "n/a", "na", "null", "nan"}
+    df = pd.read_csv(path)
+    print(f"\nLoaded: {path.name}")
+    print("Rows:", len(df))
+    print("Columns:", len(df.columns))
+    return df
 
+def inspect_dataset(name, df, target=None):
+    print(f"\n{'=' * 55}")
+    print(name)
+    print("=" * 55)
 
-def clean_text(value):
-    return " ".join((value or "").split())
+    print("\nColumns:")
+    print(df.columns.tolist())
 
+    print("\nMissing values:")
+    print(df.isnull().sum().to_string())
 
-def split_options(value):
-    return [
-        clean_text(item)
-        for item in re.split(r"\s*,\s*", value or "")
-        if clean_text(item).casefold() not in EMPTY_VALUES
-    ]
+    print("\nDuplicate rows:", df.duplicated().sum())
 
+    if target and target in df.columns:
+        print(f"\n{target} distribution:")
+        print(df[target].value_counts(dropna=False).to_string())
 
-def main():
-    if not INPUT_FILE.exists():
-        raise FileNotFoundError(f"Dataset not found: {INPUT_FILE}")
+    audit = pd.DataFrame({
+        "column": df.columns,
+        "dtype": df.dtypes.astype(str).values,
+        "missing": df.isnull().sum().values,
+        "unique": df.nunique().values
+    })
 
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    audit.to_csv(
+        PROCESSED / f"{name.lower().replace(' ', '_')}_audit.csv",
+        index=False
+    )
 
-    with INPUT_FILE.open(encoding="utf-8-sig", newline="") as file:
-        reader = csv.DictReader(file)
-        columns = reader.fieldnames or []
+    return df
 
-        required = {TARGET, *SKILL_FIELDS.values()}
-        missing = required.difference(columns)
-        if missing:
-            raise ValueError(f"Dataset is missing columns: {sorted(missing)}")
+# 1. Original career dataset
+original = load_csv(
+    RAW / "Career_Path_Dataset_with_Career.csv"
+)
 
-        cleaned_rows = []
-        seen_rows = set()
-        options = {}
+if original is not None:
+    inspect_dataset(
+        "Original Career Dataset",
+        original,
+        "Suggested_Career_Path"
+    )
 
-        for row in reader:
-            cleaned = {
-                column: clean_text(row.get(column))
-                for column in columns
-            }
+# 2. Student career dataset
+student = load_csv(
+    RAW / "student_career_success_dataset.csv"
+)
 
-            if cleaned[TARGET].casefold() in EMPTY_VALUES:
-                continue
+if student is not None:
+    inspect_dataset(
+        "Student Career Dataset",
+        student,
+        "Career_Field"
+    )
 
-            row_key = tuple(cleaned[column] for column in columns)
-            if row_key in seen_rows:
-                continue
-            seen_rows.add(row_key)
+# 3. Indian job market dataset
+excel_files = list(JOB_MARKET.glob("*.xlsx"))
 
-            cleaned_rows.append(cleaned)
+if excel_files:
+    job = pd.read_excel(excel_files[0])
 
-            for category, column in SKILL_FIELDS.items():
-                for option in split_options(cleaned[column]):
-                    key = (category, option.casefold())
-                    options.setdefault(key, (category, option))
+    inspect_dataset(
+        "Indian Job Market Dataset",
+        job
+    )
+else:
+    print("\nIndian job-market Excel file not found.")
 
-    output_columns = [
-        column for column in columns
-        if column not in DROP_COLUMNS
-    ]
-
-    with CLEAN_FILE.open("w", encoding="utf-8", newline="") as file:
-        writer = csv.DictWriter(file, fieldnames=output_columns)
-        writer.writeheader()
-        for row in cleaned_rows:
-            writer.writerow({key: row[key] for key in output_columns})
-
-    with OPTIONS_FILE.open("w", encoding="utf-8", newline="") as file:
-        writer = csv.writer(file)
-        writer.writerow(["category", "option"])
-        for category, option in sorted(options.values()):
-            writer.writerow([category, option])
-
-    career_labels = {
-        row[TARGET] for row in cleaned_rows
-    }
-
-    print(f"Cleaned rows: {len(cleaned_rows)}")
-    print(f"Career labels: {len(career_labels)}")
-    print(f"Checkbox options: {len(options)}")
-    print(f"Saved: {CLEAN_FILE}")
-    print(f"Saved: {OPTIONS_FILE}")
-
-
-if __name__ == "__main__":
-    main()
+print("\nDATASET INSPECTION COMPLETED.")
+print("Audit reports saved in data/processed/")
