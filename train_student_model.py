@@ -71,7 +71,9 @@ preprocessor = ColumnTransformer([
 model = Pipeline([
     ("preprocessor", preprocessor),
     ("classifier", RandomForestClassifier(
-        n_estimators=400,
+        n_estimators=150,
+        max_depth=15,
+        min_samples_leaf=5,
         class_weight="balanced_subsample",
         random_state=42,
         n_jobs=-1
@@ -118,9 +120,9 @@ report = classification_report(
 print("\nCLASSIFICATION REPORT")
 print(report)
 
-joblib.dump(model, MODEL_DIR / "student_career_model.joblib")
+joblib.dump(model, MODEL_DIR / "student_career_model_small.joblib")
 
-with open(MODEL_DIR / "student_model_metrics.json", "w") as f:
+with open(MODEL_DIR / "student_model_metrics_small.json", "w") as f:
     json.dump({
         "accuracy": accuracy,
         "weighted_f1": weighted_f1,

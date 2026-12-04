@@ -3,6 +3,7 @@ import json
 import sqlite3
 from datetime import datetime
 from pathlib import Path
+import os
 
 from flask import Flask, jsonify, render_template, request
 
@@ -12,7 +13,11 @@ from recommendation_engine import recommend_careers
 app = Flask(__name__)
 
 BASE_DIR = Path(__file__).resolve().parent
-DATABASE = BASE_DIR / "skillgraph.db"
+DATABASE = (
+    Path("/tmp/skillgraph.db")
+    if os.environ.get("VERCEL")
+    else BASE_DIR / "skillgraph.db"
+)
 
 app.config["JSON_SORT_KEYS"] = False
 

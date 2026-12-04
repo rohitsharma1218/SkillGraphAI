@@ -3,4 +3,5 @@ __pycache__/
 *.py[cod]
 .env
 *.db
-*.joblib
+/models/student_career_model.joblib
+!/models/student_career_model_small.joblib

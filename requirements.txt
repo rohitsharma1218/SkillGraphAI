@@ -1,5 +1,6 @@
+
 Flask
-numpy
-pandas
-scikit-learn
-joblib
+numpy==2.4.6
+pandas==3.0.3
+scikit-learn==1.9.1
+joblib==1.6.0
